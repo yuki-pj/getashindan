@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getashindan - あなたに合う下駄診断</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- スタート画面 -->
+        <div id="start-screen" class="screen active">
+            <div class="character-area">
+                <div class="character-placeholder">🧞‍♂️</div> <!-- 仮の魔人 -->
+            </div>
+            <h1>下駄の精霊が<br>あなたを見通す...</h1>
+            <p>いくつかの質問に答えるだけで、<br>あなたにぴったりの下駄を導き出そう。</p>
+            <button id="start-btn" class="btn-primary">診断を始める</button>
+        </div>
+
+        <!-- 質問画面 -->
+        <div id="question-screen" class="screen hidden">
+            <div class="character-area-small">
+                <div class="character-placeholder-small">🧞‍♂️</div>
+            </div>
+            <div class="question-box">
+                <h2 id="question-text">質問テキストがここに入ります</h2>
+            </div>
+            <div class="answers-area" id="answers-container">
+                <!-- ボタンはJSで生成 -->
+            </div>
+        </div>
+
+        <!-- ロード画面（思考中） -->
+        <div id="loading-screen" class="screen hidden">
+            <div class="loader">
+                <div class="crystal-ball">🔮</div>
+                <p>精霊が沈思黙考中...</p>
+            </div>
+        </div>
+
+        <!-- 結果画面 -->
+        <div id="result-screen" class="screen hidden">
+            <div class="result-header">あなたにぴったりの下駄は...</div>
+            <div class="result-content">
+                <div class="result-image-placeholder" id="result-image">👟</div>
+                <h2 id="result-title">結果タイトル</h2>
+                <p id="result-description">結果の説明文がここに入ります。</p>
+            </div>
+            <button id="retry-btn" class="btn-secondary">もう一度占う</button>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
