@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下駄診断 | あなたに寄り添う一足を</title>
+    <meta name="description" content="あなたのライフスタイルに最適な下駄を提案する診断アプリ。和風モダンの空間で、あなただけの一足を見つけましょう。">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; form-action 'self';">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon2.webp" type="image/webp">
+</head>
+
+<body>
+    <div class="app-background"></div>
+    <div class="app-wrapper">
+        <header class="app-header">
+            <h1 class="logo">下駄診断</h1>
+        </header>
+
+        <main class="app-main">
+            <!-- スタート画面 -->
+            <section id="start-screen" class="screen active">
+                <div class="card start-card">
+                    <div class="card-content">
+                        <div class="decorative-icon">
+                            <img src="favicon2.webp" alt="下駄アイコン">
+                        </div>
+                        <h2 class="title-main">あなたに<br>寄り添う一足を</h2>
+                        <p class="text-sub">
+                            ライフスタイルや好みに合わせて、<br>
+                            最適な下駄をご提案いたします。
+                        </p>
+                        <button id="start-btn" class="btn btn-primary">
+                            <span class="btn-text">診断を始める</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 質問画面 -->
+            <section id="question-screen" class="screen">
+                <div class="card question-card">
+                    <div class="progress-area">
+                        <div class="progress-label">
+                            <span class="current">問 <span id="current-question">1</span></span>
+                            <span class="separator">/</span>
+                            <span class="total"><span id="total-questions">5</span></span>
+                        </div>
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 id="question-text" class="question-title"></h2>
+                        <div id="options-container" class="options-grid"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 結果画面 -->
+            <section id="result-screen" class="screen">
+                <div class="card result-card">
+                    <div class="card-content">
+                        <h2 class="result-heading">診断結果</h2>
+                        <div class="result-display">
+                            <div class="result-image-area">
+                                <div class="result-icon">✨</div>
+                            </div>
+                            <h3 id="result-name" class="result-name"></h3>
+                            <p id="result-description" class="result-description"></p>
+                            <div id="result-features" class="feature-tags"></div>
+                        </div>
+                        <button id="restart-btn" class="btn btn-secondary">
+                            <span class="btn-text">もう一度診断する</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <small>&copy; 2024 Geta Selection</small>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
